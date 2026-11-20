@@ -3,7 +3,7 @@ package com.skoolix.service;
 import com.skoolix.dto.request.StudentRequest;
 import com.skoolix.dto.response.SectionResponse;
 import com.skoolix.dto.response.StudentResponse;
-import com.skoolix.enums.StudentStatus;
+import com.skoolix.model.enums.StudentStatus;
 import com.skoolix.wrapper.PageResponse;
 import org.springframework.data.domain.Pageable;
 

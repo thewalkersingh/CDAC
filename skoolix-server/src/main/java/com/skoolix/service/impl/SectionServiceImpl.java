@@ -2,10 +2,10 @@ package com.skoolix.service.impl;
 
 import com.skoolix.dto.request.SectionRequest;
 import com.skoolix.dto.response.SectionResponse;
-import com.skoolix.entity.Classroom;
-import com.skoolix.entity.Section;
-import com.skoolix.entity.Subject;
-import com.skoolix.entity.Teacher;
+import com.skoolix.model.Classroom;
+import com.skoolix.model.Section;
+import com.skoolix.model.Subject;
+import com.skoolix.model.Teacher;
 import com.skoolix.exception.ResourceNotFoundException;
 import com.skoolix.mapper.SectionMapper;
 import com.skoolix.repository.*;

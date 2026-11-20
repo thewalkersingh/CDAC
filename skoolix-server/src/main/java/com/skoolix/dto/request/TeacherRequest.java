@@ -1,6 +1,6 @@
 package com.skoolix.dto.request;
 
-import com.skoolix.enums.TeacherStatus;
+import com.skoolix.model.enums.TeacherStatus;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Size;
 import lombok.AllArgsConstructor;

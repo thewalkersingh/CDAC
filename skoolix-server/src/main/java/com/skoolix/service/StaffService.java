@@ -2,9 +2,9 @@ package com.skoolix.service;
 
 import com.skoolix.dto.request.StaffRequest;
 import com.skoolix.dto.response.StaffResponse;
-import com.skoolix.enums.Department;
-import com.skoolix.enums.StaffRole;
-import com.skoolix.enums.StaffStatus;
+import com.skoolix.model.enums.Department;
+import com.skoolix.model.enums.StaffRole;
+import com.skoolix.model.enums.StaffStatus;
 import com.skoolix.wrapper.PageResponse;
 import org.springframework.data.domain.Pageable;
 

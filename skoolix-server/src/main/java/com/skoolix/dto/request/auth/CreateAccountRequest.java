@@ -3,8 +3,8 @@ package com.skoolix.dto.request.auth;
 // ── CreateAccountRequest ──────────────────────────────────────────────────────
 // Admin creates account directly — ACTIVE immediately
 
-import com.skoolix.enums.Gender;
-import com.skoolix.enums.UserRole;
+import com.skoolix.model.enums.Gender;
+import com.skoolix.model.enums.UserRole;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Size;
@@ -41,6 +41,6 @@ public class CreateAccountRequest {
 	private Long schoolId;
 	
 	@NotNull
-	private Long roleEntityId;      // required — admin must link to existing entity
+	private Long roleEntityId;      // required — admin must link to existing model
 	
 }

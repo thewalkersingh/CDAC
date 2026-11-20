@@ -1,7 +1,7 @@
 package com.skoolix.security;
 
-import com.skoolix.entity.User;
-import com.skoolix.enums.UserStatus;
+import com.skoolix.model.User;
+import com.skoolix.model.enums.UserStatus;
 import org.springframework.security.core.authority.SimpleGrantedAuthority;
 import org.springframework.security.core.userdetails.UserDetails;
 
@@ -9,7 +9,7 @@ import java.util.List;
 
 public class CustomUserDetails implements UserDetails {
 	
-	// Expose the underlying User entity for use in filters/services
+	// Expose the underlying User model for use in filters/services
 	private final User user;
 	
 	public CustomUserDetails(User user) {

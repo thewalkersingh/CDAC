@@ -1,8 +1,8 @@
 package com.skoolix.controller;
 
 import com.skoolix.dto.response.auth.UserResponse;
-import com.skoolix.enums.UserRole;
-import com.skoolix.enums.UserStatus;
+import com.skoolix.model.enums.UserRole;
+import com.skoolix.model.enums.UserStatus;
 import com.skoolix.service.UserService;
 import com.skoolix.wrapper.ApiResponse;
 import com.skoolix.wrapper.PageResponse;

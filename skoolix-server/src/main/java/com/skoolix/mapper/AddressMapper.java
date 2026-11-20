@@ -2,7 +2,7 @@ package com.skoolix.mapper;
 
 import com.skoolix.dto.request.AddressRequest;
 import com.skoolix.dto.response.AddressResponse;
-import com.skoolix.entity.Address;
+import com.skoolix.model.Address;
 import org.mapstruct.Mapper;
 
 @Mapper(componentModel = "spring")

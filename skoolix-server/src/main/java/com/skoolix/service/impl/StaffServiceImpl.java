@@ -2,11 +2,11 @@ package com.skoolix.service.impl;
 
 import com.skoolix.dto.request.StaffRequest;
 import com.skoolix.dto.response.StaffResponse;
-import com.skoolix.entity.School;
-import com.skoolix.entity.Staff;
-import com.skoolix.enums.Department;
-import com.skoolix.enums.StaffRole;
-import com.skoolix.enums.StaffStatus;
+import com.skoolix.model.School;
+import com.skoolix.model.Staff;
+import com.skoolix.model.enums.Department;
+import com.skoolix.model.enums.StaffRole;
+import com.skoolix.model.enums.StaffStatus;
 import com.skoolix.mapper.StaffMapper;
 import com.skoolix.repository.SchoolRepository;
 import com.skoolix.repository.StaffRepository;

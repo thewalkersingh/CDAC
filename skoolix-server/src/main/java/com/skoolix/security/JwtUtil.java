@@ -1,6 +1,6 @@
 package com.skoolix.security;
 
-import com.skoolix.entity.User;
+import com.skoolix.model.User;
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.Jwts;
 import io.jsonwebtoken.security.Keys;

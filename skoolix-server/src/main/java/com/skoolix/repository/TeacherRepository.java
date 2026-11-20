@@ -1,7 +1,7 @@
 package com.skoolix.repository;
 
-import com.skoolix.entity.Teacher;
-import com.skoolix.enums.TeacherStatus;
+import com.skoolix.model.Teacher;
+import com.skoolix.model.enums.TeacherStatus;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.jpa.repository.JpaRepository;

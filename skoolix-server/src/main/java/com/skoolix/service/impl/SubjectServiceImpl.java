@@ -2,9 +2,9 @@ package com.skoolix.service.impl;
 
 import com.skoolix.dto.request.SubjectRequest;
 import com.skoolix.dto.response.SubjectResponse;
-import com.skoolix.entity.Subject;
-import com.skoolix.entity.Teacher;
-import com.skoolix.enums.SubjectStatus;
+import com.skoolix.model.Subject;
+import com.skoolix.model.Teacher;
+import com.skoolix.model.enums.SubjectStatus;
 import com.skoolix.exception.ResourceNotFoundException;
 import com.skoolix.mapper.SubjectMapper;
 import com.skoolix.repository.SubjectRepository;

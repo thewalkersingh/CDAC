@@ -2,7 +2,7 @@ package com.skoolix.controller;
 
 import com.skoolix.dto.request.SubjectRequest;
 import com.skoolix.dto.response.SubjectResponse;
-import com.skoolix.enums.SubjectStatus;
+import com.skoolix.model.enums.SubjectStatus;
 import com.skoolix.mapper.SubjectMapper;
 import com.skoolix.repository.SubjectRepository;
 import com.skoolix.service.SubjectService;

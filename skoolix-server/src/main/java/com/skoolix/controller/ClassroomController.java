@@ -2,7 +2,7 @@ package com.skoolix.controller;
 
 import com.skoolix.dto.request.ClassroomRequest;
 import com.skoolix.dto.response.ClassroomResponse;
-import com.skoolix.enums.ClassroomStatus;
+import com.skoolix.model.enums.ClassroomStatus;
 import com.skoolix.service.ClassroomService;
 import com.skoolix.wrapper.ApiResponse;
 import com.skoolix.wrapper.PageResponse;

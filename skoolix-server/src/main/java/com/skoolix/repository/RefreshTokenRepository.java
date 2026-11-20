@@ -1,6 +1,6 @@
 package com.skoolix.repository;
 
-import com.skoolix.entity.RefreshToken;
+import com.skoolix.model.RefreshToken;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Modifying;
 import org.springframework.data.jpa.repository.Query;

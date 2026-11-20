@@ -1,15 +1,13 @@
 package com.skoolix.data;
 
 import com.github.javafaker.Faker;
-import com.skoolix.entity.Classroom;
-import com.skoolix.entity.Section;
+import com.skoolix.model.Classroom;
+import com.skoolix.model.Section;
 import com.skoolix.repository.ClassroomRepository;
 import com.skoolix.repository.SectionRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.boot.CommandLineRunner;
-import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
-import org.springframework.core.annotation.Order;
 
 import java.util.List;
 

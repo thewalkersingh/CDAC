@@ -2,7 +2,7 @@ package com.skoolix.controller;
 
 import com.skoolix.dto.request.SchoolRequest;
 import com.skoolix.dto.response.SchoolResponse;
-import com.skoolix.enums.SchoolStatus;
+import com.skoolix.model.enums.SchoolStatus;
 import com.skoolix.exception.ResourceNotFoundException;
 import com.skoolix.service.SchoolService;
 import com.skoolix.wrapper.ApiResponse;

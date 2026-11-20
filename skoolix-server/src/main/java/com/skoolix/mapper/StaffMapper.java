@@ -2,7 +2,7 @@ package com.skoolix.mapper;
 
 import com.skoolix.dto.request.StaffRequest;
 import com.skoolix.dto.response.StaffResponse;
-import com.skoolix.entity.Staff;
+import com.skoolix.model.Staff;
 import org.mapstruct.Mapper;
 import org.mapstruct.Mapping;
 

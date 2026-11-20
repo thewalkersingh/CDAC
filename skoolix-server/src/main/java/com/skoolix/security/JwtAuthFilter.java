@@ -1,6 +1,6 @@
 package com.skoolix.security;
 
-import com.skoolix.entity.User;
+import com.skoolix.model.User;
 import com.skoolix.repository.UserRepository;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;

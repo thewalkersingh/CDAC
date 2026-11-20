@@ -2,8 +2,8 @@ package com.skoolix.dto.request.auth;
 
 // Self registration — creates PENDING user awaiting admin approval
 
-import com.skoolix.enums.Gender;
-import com.skoolix.enums.UserRole;
+import com.skoolix.model.enums.Gender;
+import com.skoolix.model.enums.UserRole;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Size;

@@ -1,9 +1,9 @@
 package com.skoolix.repository;
 
-import com.skoolix.entity.Staff;
-import com.skoolix.enums.Department;
-import com.skoolix.enums.StaffRole;
-import com.skoolix.enums.StaffStatus;
+import com.skoolix.model.Staff;
+import com.skoolix.model.enums.Department;
+import com.skoolix.model.enums.StaffRole;
+import com.skoolix.model.enums.StaffStatus;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.jpa.repository.JpaRepository;

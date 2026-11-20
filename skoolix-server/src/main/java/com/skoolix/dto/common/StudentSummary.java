@@ -1,6 +1,6 @@
 package com.skoolix.dto.common;
 
-import com.skoolix.enums.StudentStatus;
+import com.skoolix.model.enums.StudentStatus;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;

@@ -1,6 +1,6 @@
 package com.skoolix.dto.request;
 
-import com.skoolix.enums.Gender;
+import com.skoolix.model.enums.Gender;
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;

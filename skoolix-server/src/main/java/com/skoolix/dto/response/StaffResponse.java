@@ -1,9 +1,9 @@
 package com.skoolix.dto.response;
 
 import com.skoolix.dto.common.StaffSummary;
-import com.skoolix.enums.Department;
-import com.skoolix.enums.StaffRole;
-import com.skoolix.enums.StaffStatus;
+import com.skoolix.model.enums.Department;
+import com.skoolix.model.enums.StaffRole;
+import com.skoolix.model.enums.StaffStatus;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;

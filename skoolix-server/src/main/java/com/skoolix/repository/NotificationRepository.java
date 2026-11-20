@@ -1,7 +1,7 @@
 package com.skoolix.repository;
 
-import com.skoolix.entity.Notification;
-import com.skoolix.enums.NotificationType;
+import com.skoolix.model.Notification;
+import com.skoolix.model.enums.NotificationType;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.jpa.repository.JpaRepository;

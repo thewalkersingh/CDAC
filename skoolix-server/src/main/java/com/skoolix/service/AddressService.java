@@ -1,6 +1,6 @@
 package com.skoolix.service;
 
-import com.skoolix.entity.Address;
+import com.skoolix.model.Address;
 
 import java.util.List;
 

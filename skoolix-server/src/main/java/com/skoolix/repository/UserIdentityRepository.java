@@ -1,6 +1,6 @@
 package com.skoolix.repository;
 
-import com.skoolix.entity.UserIdentity;
+import com.skoolix.model.UserIdentity;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;

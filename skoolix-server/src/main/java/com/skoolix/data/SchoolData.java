@@ -2,14 +2,12 @@ package com.skoolix.data;
 
 import com.github.javafaker.Faker;
 import com.skoolix.dto.request.SchoolRequest;
-import com.skoolix.enums.SchoolStatus;
+import com.skoolix.model.enums.SchoolStatus;
 import com.skoolix.repository.SchoolRepository;
 import com.skoolix.service.SchoolService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.boot.CommandLineRunner;
-import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
-import org.springframework.core.annotation.Order;
 
 import java.util.List;
 

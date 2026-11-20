@@ -3,7 +3,7 @@ package com.skoolix.controller;
 import com.skoolix.dto.request.TeacherRequest;
 import com.skoolix.dto.response.SectionResponse;
 import com.skoolix.dto.response.TeacherResponse;
-import com.skoolix.enums.TeacherStatus;
+import com.skoolix.model.enums.TeacherStatus;
 import com.skoolix.mapper.TeacherMapper;
 import com.skoolix.service.TeacherService;
 import com.skoolix.wrapper.ApiResponse;

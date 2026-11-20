@@ -2,7 +2,7 @@ package com.skoolix.service;
 
 import com.skoolix.dto.request.ClassroomRequest;
 import com.skoolix.dto.response.ClassroomResponse;
-import com.skoolix.enums.ClassroomStatus;
+import com.skoolix.model.enums.ClassroomStatus;
 import com.skoolix.wrapper.PageResponse;
 import org.springframework.data.domain.Pageable;
 

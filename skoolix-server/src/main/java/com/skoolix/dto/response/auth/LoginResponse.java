@@ -1,7 +1,7 @@
 package com.skoolix.dto.response.auth;
 
-import com.skoolix.enums.UserRole;
-import com.skoolix.enums.UserStatus;
+import com.skoolix.model.enums.UserRole;
+import com.skoolix.model.enums.UserStatus;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;

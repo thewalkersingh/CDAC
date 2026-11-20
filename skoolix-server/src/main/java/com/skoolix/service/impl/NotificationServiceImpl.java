@@ -1,8 +1,8 @@
 package com.skoolix.service.impl;
 
-import com.skoolix.entity.Notification;
-import com.skoolix.enums.NotificationChannel;
-import com.skoolix.enums.NotificationType;
+import com.skoolix.model.Notification;
+import com.skoolix.model.enums.NotificationChannel;
+import com.skoolix.model.enums.NotificationType;
 import com.skoolix.repository.NotificationRepository;
 import com.skoolix.service.NotificationService;
 import jakarta.mail.MessagingException;

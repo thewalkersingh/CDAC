@@ -1,17 +1,15 @@
 package com.skoolix.data;
 
 import com.skoolix.dto.request.SubjectRequest;
-import com.skoolix.entity.Section;
-import com.skoolix.entity.Subject;
-import com.skoolix.enums.SubjectStatus;
+import com.skoolix.model.Section;
+import com.skoolix.model.Subject;
+import com.skoolix.model.enums.SubjectStatus;
 import com.skoolix.repository.SectionRepository;
 import com.skoolix.repository.SubjectRepository;
 import com.skoolix.service.SubjectService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.boot.CommandLineRunner;
-import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
-import org.springframework.core.annotation.Order;
 
 import java.util.ArrayList;
 import java.util.List;

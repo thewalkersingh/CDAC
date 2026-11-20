@@ -4,19 +4,17 @@ import com.github.javafaker.Faker;
 import com.skoolix.dto.request.AddressRequest;
 import com.skoolix.dto.request.ParentRequest;
 import com.skoolix.dto.request.UserIdentityRequest;
-import com.skoolix.entity.Parent;
-import com.skoolix.entity.Student;
-import com.skoolix.enums.Gender;
-import com.skoolix.enums.ParentStatus;
+import com.skoolix.model.Parent;
+import com.skoolix.model.Student;
+import com.skoolix.model.enums.Gender;
+import com.skoolix.model.enums.ParentStatus;
 import com.skoolix.repository.ParentRepository;
 import com.skoolix.repository.StudentRepository;
 import com.skoolix.service.ParentService;
 import com.skoolix.service.StudentService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.boot.CommandLineRunner;
-import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
-import org.springframework.core.annotation.Order;
 
 import java.util.List;
 

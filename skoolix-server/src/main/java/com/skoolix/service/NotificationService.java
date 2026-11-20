@@ -1,7 +1,7 @@
 package com.skoolix.service;
 
-import com.skoolix.enums.NotificationChannel;
-import com.skoolix.enums.NotificationType;
+import com.skoolix.model.enums.NotificationChannel;
+import com.skoolix.model.enums.NotificationType;
 
 // NotificationService — thin layer you expand later
 public interface NotificationService {

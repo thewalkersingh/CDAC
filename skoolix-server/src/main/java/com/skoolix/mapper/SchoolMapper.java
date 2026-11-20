@@ -2,7 +2,7 @@ package com.skoolix.mapper;
 
 import com.skoolix.dto.request.SchoolRequest;
 import com.skoolix.dto.response.SchoolResponse;
-import com.skoolix.entity.School;
+import com.skoolix.model.School;
 import org.mapstruct.Mapper;
 
 @Mapper(

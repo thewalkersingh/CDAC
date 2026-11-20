@@ -1,17 +1,15 @@
 package com.skoolix.data;
 
-import com.skoolix.entity.User;
-import com.skoolix.entity.UserIdentity;
-import com.skoolix.enums.Gender;
-import com.skoolix.enums.UserRole;
-import com.skoolix.enums.UserStatus;
+import com.skoolix.model.User;
+import com.skoolix.model.UserIdentity;
+import com.skoolix.model.enums.Gender;
+import com.skoolix.model.enums.UserRole;
+import com.skoolix.model.enums.UserStatus;
 import com.skoolix.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.boot.CommandLineRunner;
-import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
-import org.springframework.core.annotation.Order;
 import org.springframework.security.crypto.password.PasswordEncoder;
 
 @Slf4j
@@ -52,7 +50,7 @@ public class AdminUserSeeder {
 			User superadmin = User.builder().identity(superIdentity)
 			                      .password(passwordEncoder.encode("admin@1234"))  // change after first login
 			                      .userRole(UserRole.SUPER_ADMIN)
-			                      .roleEntityId(null)     // ADMIN is not linked to any entity
+			                      .roleEntityId(null)     // ADMIN is not linked to any model
 			                      .userStatus(UserStatus.ACTIVE).firstLogin(false)      // ADMIN doesn't need OTP flow
 			                      .build();
 			userRepository.save(superadmin);
@@ -70,7 +68,7 @@ public class AdminUserSeeder {
 			User admin = User.builder().identity(adminIdentity)
 			                 .password(passwordEncoder.encode("admin@1234"))  // change after first login
 			                 .userRole(UserRole.ADMIN)
-			                 .roleEntityId(null)     // ADMIN is not linked to any entity
+			                 .roleEntityId(null)     // ADMIN is not linked to any model
 			                 .userStatus(UserStatus.ACTIVE).firstLogin(false)      // ADMIN doesn't need OTP flow
 			                 .build();
 			userRepository.save(admin);

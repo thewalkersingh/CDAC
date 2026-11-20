@@ -1,7 +1,7 @@
 package com.skoolix.dto.response;
 
 import com.skoolix.dto.common.SubjectSummary;
-import com.skoolix.enums.TeacherStatus;
+import com.skoolix.model.enums.TeacherStatus;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;

@@ -3,8 +3,8 @@ package com.skoolix.mapper;
 import com.skoolix.dto.common.TeacherSummary;
 import com.skoolix.dto.request.SubjectRequest;
 import com.skoolix.dto.response.SubjectResponse;
-import com.skoolix.entity.Subject;
-import com.skoolix.entity.Teacher;
+import com.skoolix.model.Subject;
+import com.skoolix.model.Teacher;
 import org.mapstruct.Mapper;
 import org.mapstruct.Mapping;
 

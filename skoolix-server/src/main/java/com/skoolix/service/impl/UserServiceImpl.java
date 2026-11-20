@@ -1,9 +1,9 @@
 package com.skoolix.service.impl;
 
 import com.skoolix.dto.response.auth.UserResponse;
-import com.skoolix.entity.User;
-import com.skoolix.enums.UserRole;
-import com.skoolix.enums.UserStatus;
+import com.skoolix.model.User;
+import com.skoolix.model.enums.UserRole;
+import com.skoolix.model.enums.UserStatus;
 import com.skoolix.exception.ResourceNotFoundException;
 import com.skoolix.repository.UserRepository;
 import com.skoolix.service.UserService;

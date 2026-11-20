@@ -1,6 +1,6 @@
 package com.skoolix.dto.response;
 
-import com.skoolix.enums.Gender;
+import com.skoolix.model.enums.Gender;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;

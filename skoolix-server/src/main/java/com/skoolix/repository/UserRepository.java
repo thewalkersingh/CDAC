@@ -1,8 +1,8 @@
 package com.skoolix.repository;
 
-import com.skoolix.entity.User;
-import com.skoolix.enums.UserRole;
-import com.skoolix.enums.UserStatus;
+import com.skoolix.model.User;
+import com.skoolix.model.enums.UserRole;
+import com.skoolix.model.enums.UserStatus;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.jpa.repository.JpaRepository;

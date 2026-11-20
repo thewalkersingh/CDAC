@@ -1,6 +1,6 @@
 package com.skoolix.dto.response;
 
-import com.skoolix.enums.SubjectStatus;
+import com.skoolix.model.enums.SubjectStatus;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;

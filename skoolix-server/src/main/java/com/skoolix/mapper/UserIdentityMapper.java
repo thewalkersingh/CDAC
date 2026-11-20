@@ -2,7 +2,7 @@ package com.skoolix.mapper;
 
 import com.skoolix.dto.request.UserIdentityRequest;
 import com.skoolix.dto.response.UserIdentityResponse;
-import com.skoolix.entity.UserIdentity;
+import com.skoolix.model.UserIdentity;
 import org.mapstruct.Mapper;
 import org.mapstruct.factory.Mappers;
 
@@ -20,9 +20,9 @@ public interface UserIdentityMapper {
 }
 /*
 🔑 How this works
-toEntity() → takes a UserIdentityRequest (from client) and builds a UserIdentity entity ready for persistence.
+toEntity() → takes a UserIdentityRequest (from client) and builds a UserIdentity model ready for persistence.
 
-toResponse() → takes a UserIdentity entity (from DB) and converts it into a clean UserIdentityResponse for API output.
+toResponse() → takes a UserIdentity model (from DB) and converts it into a clean UserIdentityResponse for API output.
 
 componentModel = "spring" → lets you inject the mapper as a Spring bean (@Autowired or constructor injection).
 

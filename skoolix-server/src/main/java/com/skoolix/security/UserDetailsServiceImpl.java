@@ -1,6 +1,6 @@
 package com.skoolix.security;
 
-import com.skoolix.entity.User;
+import com.skoolix.model.User;
 import com.skoolix.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;

@@ -1,8 +1,8 @@
 package com.skoolix.dto.request;
 
-import com.skoolix.enums.Department;
-import com.skoolix.enums.StaffRole;
-import com.skoolix.enums.StaffStatus;
+import com.skoolix.model.enums.Department;
+import com.skoolix.model.enums.StaffRole;
+import com.skoolix.model.enums.StaffStatus;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Size;
 import lombok.AllArgsConstructor;

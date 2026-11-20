@@ -1,7 +1,7 @@
 package com.skoolix.repository;
 
-import com.skoolix.entity.OtpRecord;
-import com.skoolix.enums.OtpPurpose;
+import com.skoolix.model.OtpRecord;
+import com.skoolix.model.enums.OtpPurpose;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Modifying;
 import org.springframework.data.jpa.repository.Query;

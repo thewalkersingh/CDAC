@@ -3,7 +3,7 @@ package com.skoolix.controller;
 import com.skoolix.dto.common.StudentSummary;
 import com.skoolix.dto.request.ParentRequest;
 import com.skoolix.dto.response.ParentResponse;
-import com.skoolix.enums.ParentStatus;
+import com.skoolix.model.enums.ParentStatus;
 import com.skoolix.service.ParentService;
 import com.skoolix.wrapper.ApiResponse;
 import com.skoolix.wrapper.PageResponse;
