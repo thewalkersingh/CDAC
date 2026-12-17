@@ -1,0 +1,25 @@
+Section A (50)
+	- Quantitative Aptitude (15)
+	- Reasoning (10) // Prepare Later
+	- Computer Fundamentals (10)
+	- English (15)
+
+Section B (50)
+	- C Programming (10)
+	- Data Structure (10)
+	- OOPs (10)
+	- OS (5)
+	- Network (5) // Prepare Later
+	- Big Data (5) // Prepare Later
+	- Intro to AI (5) // Prepare Later
+
+Total = 50 + 50 = 100
+	
+
+# To Get rank below 1000
+- I have to Attempt = 75
+- Must Be Correct = 65
+- Marks to Score= 170+
+
+# Focus Area
+- Aptitude
