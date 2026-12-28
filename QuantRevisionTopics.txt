@@ -1,0 +1,5 @@
+Chapter 2: Finding two number after LCM and HCF are given
+Chapter 3: Recurring Decimal
+Chapter 4: 
+Chapter 5: 
+Chapter 6: Avg of first n numbers, average of five consecutive numbers
